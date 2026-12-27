@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://media.tenor.com/RJ_AVZxYupwAAAAC/chonk-the-wizard-cat-wizard-cat.gif" width="300" alt="An orange cat in a wizard hat typing at an office computer">
   <br>
-  <sub>Me at work. Cat: <a href="https://www.instagram.com/fatchonkywizardcat/">@fatchonkywizardcat</a></sub>
+  <sub>Cat: <a href="https://www.instagram.com/fatchonkywizardcat/">@fatchonkywizardcat</a></sub>
 </p>
 
 I'm a student in Applied Mathematics and Computer Science. I'm interested in artificial intelligence and in how maths can be applied to solve problems. Right now I'm exploring where the two meet, especially numerical methods.
