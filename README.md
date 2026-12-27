@@ -6,7 +6,7 @@
   <sub>Cat: <a href="https://www.instagram.com/fatchonkywizardcat/">@fatchonkywizardcat</a></sub>
 </p>
 
-I'm a student in Applied Mathematics and Computer Science. I'm interested in artificial intelligence and in how maths can be applied to solve problems. Right now I'm exploring where the two meet, especially numerical methods.
+I'm a student in Applied Mathematics and Computer Science. I'm interested in artificial intelligence and in how maths can be applied to solve problems. Right now I'm exploring where the two meet.
 
 ## Featured projects
 
